@@ -1,0 +1,53 @@
+launcher options
+
+| key | type | required? | auto-detectable? | default value | description |
+| --- | ---- | --------- | ---------------- | ------------- | ----------- |
+| interactive | boolean | no | no | false | interact with loki or return to command line |
+
+blockchain options
+
+| key | type | default value | sample value  | required? | auto-detectable? |
+| --- | -----| ------------- | ------------- | --------- | ---------------- |
+| binary_path | file path | | src/loki/build/release/bin/lokid | yes | no |
+| network     | string | main | main, test or staging | yes | no |
+| rpc_ip      | ip | 127.0.0.1 | yes | no |
+| rpc_port    | port | 22023,38154,38157| 0 | yes | no |
+| rpc_user    | string | user | yes | no |
+| rpc_pass    | string | pass | yes | no |
+| zmq_port    | port | 22024,38154,38158| 0 | no | no |
+| p2p_port    | port | 22022,38153,38156 | 0 | no | no |
+| data_dir    | string | ~/.loki[/testnet] | loki_data | no | no |
+
+network options
+
+| key | sample value | type | required? | auto-detectable? |
+| --- | ------------ | ---- | --------- | ---------------- |
+| binary_path     | src/loki-network/lokinet | file path | no | no |
+| bootstrap_url   | http://206.81.100.174/n-st-1.signed | url | no | no |
+| bootstrap_path  | ~/.lokinet/bootstrap.signed | file path | no | no |
+| rpc_ip          | 127.0.0.1 | ip | no | no |
+| rpc_port        | 28082 | port | no | no |
+| public_ip       | 206.81.100.174 | ip | no | yes |
+| public_port     | 1090 | port | no | no |
+| internal_port   | 1090 | port | no | no |
+| dns_ip          | 127.0.0.1 | ip | no | yes |
+| dns_port        | 53 | port | no | yes |
+| ifname          | lokinet0 | string up to 16 characters | no | yes |
+| ifaddr          | 10.0.0.1/8 | network | no | yes |
+| netid           | service | string up to 8 characters | no | yes |
+| nickname        | ldl | string | no | no |
+| verbose         | true | boolean | no | no |
+| auto_config_test_host | www.google.com | string | no | no |
+| auto_config_test_port | 80 | port | no | no |
+| testnet         | true | boolean | no | yes |
+
+storage options
+
+| key | sample value | type | required? | auto-detectable? |
+| --- | ------------ | ---- | --------- | ---------------- |
+| binary_path      | src/loki-storage-server/build/httpserver | file path | yes | no |
+| port             | 8080 | port | no | no |
+| log_level        | debug | string | no | no |
+| identity_path    | ./identity.private | file path | no | no |
+| output_log       | logs | path | no | no |
+| db_location      | . | file path | no | no |
