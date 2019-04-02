@@ -22,9 +22,9 @@ network options
 
 | key | sample value | type | required? | auto-detectable? |
 | --- | ------------ | ---- | --------- | ---------------- |
-| binary_path     | src/loki-network/lokinet | file path | no | no |
+| binary_path     | src/loki-network/lokinet | file path | yes | no |
 | bootstrap_url   | http://206.81.100.174/n-st-1.signed | url | no | no |
-| bootstrap_path  | ~/.lokinet/bootstrap.signed | file path | no | no |
+| bootstrap_path  | ~/.lokinet/bootstrap.signed | file path | no | yes |
 | rpc_ip          | 127.0.0.1 | ip | no | no |
 | rpc_port        | 28082 | port | no | no |
 | public_ip       | 206.81.100.174 | ip | no | yes |
