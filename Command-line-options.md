@@ -1,0 +1,1 @@
+`--start-only` - don't enter interactive console mode, just try to start suite if not already started.
