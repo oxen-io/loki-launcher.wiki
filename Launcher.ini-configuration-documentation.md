@@ -2,7 +2,7 @@ launcher options
 
 | key | type | required? | auto-detectable? | default value | description |
 | --- | ---- | --------- | ---------------- | ------------- | ----------- |
-| interactive | boolean | no | no | false | interact with loki or return to command line |
+| interactive | boolean | no | no | false | special debug mode |
 
 blockchain options
 
