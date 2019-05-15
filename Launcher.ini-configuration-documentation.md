@@ -3,13 +3,14 @@ launcher options
 | key | type | required? | auto-detectable? | default value | description |
 | --- | ---- | --------- | ---------------- | ------------- | ----------- |
 | interactive | boolean | no | no | false | special debug mode |
+| docker | boolean | no | no | false | special docker mode |
 
 blockchain options
 
 | key | type | default value | sample value  | required? | auto-detectable? |
 | --- | -----| ------------- | ------------- | --------- | ---------------- |
 | binary_path | file path | | src/loki/build/release/bin/lokid | yes | no |
-| network     | string | main | main, test or staging | yes | no |
+| network     | string | main | main, test, demo or staging | yes | no |
 | rpc_ip      | ip | 127.0.0.1 | yes | no |
 | rpc_port    | port | 22023,38154,38157| 0 | yes | no |
 | rpc_user    | string | user | yes | no |
@@ -40,6 +41,8 @@ network options
 | auto_config_test_host | www.google.com | string | no | no |
 | auto_config_test_port | 80 | port | no | no |
 | testnet         | true | boolean | no | yes |
+| data_dir | /root/lokinet | path | no | no |
+| netdb | /usr/src/app | path | no | no |
 
 storage options
 
