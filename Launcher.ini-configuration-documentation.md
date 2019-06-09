@@ -1,3 +1,6 @@
+First we check if there's a `launcher.ini` in the same directory as the loki-launcher script called (for non-global installations)
+Then we check for `/etc/loki-launcher/launcher.ini` (for global installations)
+
 launcher options
 
 | key | type | required? | auto-detectable? | default value | description |
@@ -23,6 +26,7 @@ network options
 
 | key | sample value | type | required? | auto-detectable? |
 | --- | ------------ | ---- | --------- | ---------------- |
+| enabled         | false | boolean | no | no |
 | binary_path     | src/loki-network/lokinet | file path | yes | no |
 | bootstrap_url   | http://206.81.100.174/n-st-1.signed | url | no | no |
 | bootstrap_path  | ~/.lokinet/bootstrap.signed | file path | no | yes |
@@ -48,6 +52,7 @@ storage options
 
 | key | sample value | type | required? | auto-detectable? |
 | --- | ------------ | ---- | --------- | ---------------- |
+| enabled         | false | boolean | no | no |
 | binary_path      | src/loki-storage-server/build/httpserver | file path | yes | no |
 | port             | 8080 | port | no | no |
 | log_level        | debug | string | no | no |
