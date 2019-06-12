@@ -12,11 +12,11 @@ blockchain options
 
 | key | type | default value | sample value  | required? | auto-detectable? |
 | --- | -----| ------------- | ------------- | --------- | ---------------- |
-| binary_path | file path | | src/loki/build/release/bin/lokid | yes | no |
+| binary_path | file path | | src/loki/build/release/bin/lokid | no | no |
 | restart     | boolean | false | true | no | no |
-| network     | string | main | main, test, demo or staging | yes | no |
+| network     | string | main | main, test, demo or staging | no | no |
 | rpc_ip      | ip | 127.0.0.1 | yes | no |
-| rpc_port    | port | 22023,38154,38157| 0 | yes | no |
+| rpc_port    | port | 22023,38154,38157| 0 | no | no |
 | rpc_user    | string | user | yes | no |
 | rpc_pass    | string | pass | yes | no |
 | zmq_port    | port | 22024,38154,38158| 0 | no | no |
