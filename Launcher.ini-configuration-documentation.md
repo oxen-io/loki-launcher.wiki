@@ -59,4 +59,4 @@ storage options
 | log_level        | debug | string | no | no |
 | identity_path    | ./identity.private | file path | no | no |
 | output_log       | logs | path | no | no |
-| db_location      | . | file path | no | no |
+| data_dir      | . | file path | no | no |
