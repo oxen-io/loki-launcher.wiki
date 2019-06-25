@@ -3,14 +3,17 @@ Then we check for `/etc/loki-launcher/launcher.ini` (for global installations)
 
 launcher options
 
-| key | type | required? | auto-detectable? | default value | description |
-| --- | ---- | --------- | ---------------- | ------------- | ----------- |
-| interactive | boolean | no | no | false | special debug mode |
-| docker | boolean | no | no | false | special docker mode |
-| publicIPv4 | ip | no | yes | auto-detected | public IP of your node |
-| network | string | no | no | main | which network to configure for |
-| user | string | no | no | snode | which user to configure for |
-| group | string | no | no | snode | which group to configure for |
+| key | type | required? | auto-detectable? | default value | description | added |
+| --- | ---- | --------- | ---------------- | ------------- | ----------- | ----- |
+| interactive | boolean | no | no | false | special debug mode | 0.0.1 |
+| docker | boolean | no | no | false | special docker mode | 0.0.1 |
+| prefix | path | no | no | /opt/loki-launcher | where loki-launcher install is based | 0.0.1 |
+| var_path | path | no | no | $PREFIX/var | where loki-launcher various information | 0.0.1 |
+| publicIPv4 | ip | no | yes | auto-detected | public IP of your node | 0.0.8 |
+| network | string | no | no | main | which network to configure for | 0.0.9 |
+| user | string | no | no | snode | which user to configure for | 0.0.9 |
+| group | string | no | no | snode | which group to configure for | 0.0.9 |
+| data_dir | path | no | no | ~/.loki[/testnet] | where to place blockchain and storage server data | 0.0.9 |
 
 blockchain options
 
@@ -25,7 +28,7 @@ blockchain options
 | rpc_pass    | string | pass | yes | no |
 | zmq_port    | port | 22024,38154,38158| 0 | no | no |
 | p2p_port    | port | 22022,38153,38156 | 0 | no | no |
-| data_dir    | string | ~/.loki[/testnet] | loki_data | no | no |
+| data_dir    | path | ~/.loki[/testnet] | loki_data | no | no |
 
 network options
 
