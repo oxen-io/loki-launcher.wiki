@@ -7,6 +7,8 @@ launcher options
 | --- | ---- | --------- | ---------------- | ------------- | ----------- |
 | interactive | boolean | no | no | false | special debug mode |
 | docker | boolean | no | no | false | special docker mode |
+| publicIPv4 | ip | no | yes | auto-detected | public IP of your node |
+| network | string | no | no | main | which network to configure for |
 
 blockchain options
 
