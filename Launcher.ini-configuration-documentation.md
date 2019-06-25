@@ -9,6 +9,8 @@ launcher options
 | docker | boolean | no | no | false | special docker mode |
 | publicIPv4 | ip | no | yes | auto-detected | public IP of your node |
 | network | string | no | no | main | which network to configure for |
+| user | string | no | no | snode | which user to configure for |
+| group | string | no | no | snode | which group to configure for |
 
 blockchain options
 
