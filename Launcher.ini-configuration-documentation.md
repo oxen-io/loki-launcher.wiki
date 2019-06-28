@@ -11,8 +11,8 @@ launcher options
 | var_path | path | no | no | $PREFIX/var | where loki-launcher various information | 0.0.1 |
 | publicIPv4 | ip | no | yes | auto-detected | public IP of your node | 0.0.8 |
 | network | string | no | no | main | which network to configure for | 0.0.9 |
-| user | string | no | no | snode | which user to configure for | 0.0.9 |
-| group | string | no | no | snode | which group to configure for | 0.0.9 |
+| user | string | no | no | snode | which user to configure for | 0.0.10 |
+| group | string | no | no | snode | which group to configure for | 0.0.10 |
 | data_dir | path | no | no | ~/.loki[/testnet] | where to place blockchain and storage server data | 0.0.9 |
 
 blockchain options
