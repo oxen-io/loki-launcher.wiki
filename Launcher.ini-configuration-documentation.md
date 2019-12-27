@@ -65,6 +65,5 @@ storage options
 | binary_path      | src/loki-storage-server/build/httpserver | file path | yes | no |
 | port             | 8080 | port | no | no |
 | log_level        | debug | string | no | no |
-| identity_path    | ./identity.private | file path | no | no |
 | output_log       | logs | path | no | no |
 | data_dir      | . | file path | no | no |
