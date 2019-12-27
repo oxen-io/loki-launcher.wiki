@@ -13,7 +13,7 @@ launcher options
 | network | string | no | no | main | which network to configure for | 0.0.9 |
 | user | string | no | no | snode | which user to configure for | 0.0.10 |
 | group | string | no | no | snode | which group to configure for | 0.0.10 |
-| data_dir | path | no | no | ~/.loki[/testnet] | where to place blockchain and storage server data | 0.0.9 |
+| data_dir | path | no | no | ~/.loki[/testnet] | where to place blockchain, storage and network server data | 0.0.9 |
 
 blockchain options
 
@@ -29,6 +29,7 @@ blockchain options
 | zmq_port    | port | 22024,38154,38158| 0 | no | no |
 | p2p_port    | port | 22022,38153,38156 | 0 | no | no |
 | data_dir    | path | ~/.loki[/testnet] | loki_data | no | no |
+| qun_port    | port | 22025 | 0 | no | no |
 
 network options
 
