@@ -1,5 +1,8 @@
-First we check if there's a `launcher.ini` in the same directory as the loki-launcher script called (for non-global installations)
-Then we check for `/etc/loki-launcher/launcher.ini` (for global installations)
+Launcher provides a single INI file to configure the various subsystems. 
+
+First we check if there's a `launcher.ini` in the same directory as the loki-launcher script called (for non-global installations). 
+
+Then we check for `/etc/loki-launcher/launcher.ini` (for global installations).
 
 `[launcher]` section options
 
