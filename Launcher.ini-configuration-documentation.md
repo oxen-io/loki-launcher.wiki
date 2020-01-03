@@ -1,7 +1,7 @@
 First we check if there's a `launcher.ini` in the same directory as the loki-launcher script called (for non-global installations)
 Then we check for `/etc/loki-launcher/launcher.ini` (for global installations)
 
-launcher options
+`[launcher]` section options
 
 | key | type | required? | auto-detectable? | default value | description | added |
 | --- | ---- | --------- | ---------------- | ------------- | ----------- | ----- |
@@ -15,7 +15,7 @@ launcher options
 | group | string | no | no | snode | which group to configure for | 0.0.10 |
 | data_dir | path | no | no | ~/.loki[/testnet] | where to place blockchain, storage and network server data | 0.0.9 |
 
-blockchain options
+`[blockchain]` section options
 
 | key | type | default value | sample value  | required? | auto-detectable? |
 | --- | -----| ------------- | ------------- | --------- | ---------------- |
@@ -31,7 +31,7 @@ blockchain options
 | data_dir    | path | ~/.loki[/testnet] | loki_data | no | no |
 | qun_port    | port | 22025 | 0 | no | no |
 
-network options
+`[network]` section options
 
 | key | sample value | type | required? | auto-detectable? |
 | --- | ------------ | ---- | --------- | ---------------- |
@@ -57,7 +57,7 @@ network options
 | data_dir | /root/lokinet | path | no | no |
 | netdb | /usr/src/app | path | no | no |
 
-storage options
+`[storage]` section options
 
 | key | sample value | type | required? | auto-detectable? |
 | --- | ------------ | ---- | --------- | ---------------- |
