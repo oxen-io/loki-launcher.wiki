@@ -38,13 +38,13 @@ Then we check for `/etc/loki-launcher/launcher.ini` (for global installations).
 
 | key | sample value | type | required? | auto-detectable? |
 | --- | ------------ | ---- | --------- | ---------------- |
-| enabled         | false | boolean | no | no |
-| binary_path     | src/loki-network/lokinet | file path | yes | no |
-| bootstrap_url   | http://206.81.100.174/n-st-1.signed | url | no | no |
+| enabled         | true | boolean | no | no |
+| binary_path     | /opt/loki-launcher/bin/lokinet | file path | yes | no |
+| bootstrap_url   | https://seed.lokinet.org/lokinet.signed | url | no | no |
 | bootstrap_path  | ~/.lokinet/bootstrap.signed | file path | no | yes |
 | rpc_ip          | 127.0.0.1 | ip | no | no |
 | rpc_port        | 28082 | port | no | no |
-| public_ip       | 206.81.100.174 | ip | no | yes |
+| public_ip       | 206.81.100.1 | ip | no | yes |
 | public_port     | 1090 | port | no | no |
 | internal_port   | 1090 | port | no | no |
 | dns_ip          | 127.0.0.1 | ip | no | yes |
@@ -64,9 +64,9 @@ Then we check for `/etc/loki-launcher/launcher.ini` (for global installations).
 
 | key | sample value | type | required? | auto-detectable? |
 | --- | ------------ | ---- | --------- | ---------------- |
-| enabled         | false | boolean | no | no |
-| binary_path      | src/loki-storage-server/build/httpserver | file path | yes | no |
-| port             | 8080 | port | no | no |
+| enabled         | true | boolean | no | no |
+| binary_path      | /opt/loki-launcher/bin/loki-storage | file path | yes | no |
+| port             | 22023 | port | no | no |
 | log_level        | debug | string | no | no |
 | output_log       | logs | path | no | no |
 | data_dir      | ~/.loki/storage | file path | no | no |
