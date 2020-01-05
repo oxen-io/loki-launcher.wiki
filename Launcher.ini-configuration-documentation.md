@@ -57,7 +57,7 @@ Then we check for `/etc/loki-launcher/launcher.ini` (for global installations).
 | auto_config_test_host | www.google.com | string | no | no |
 | auto_config_test_port | 80 | port | no | no |
 | testnet         | true | boolean | no | yes |
-| data_dir | /root/lokinet | path | no | no |
+| data_dir | ~/.loki/network | path | no | no |
 | netdb | /usr/src/app | path | no | no |
 
 `[storage]` section options
@@ -69,4 +69,4 @@ Then we check for `/etc/loki-launcher/launcher.ini` (for global installations).
 | port             | 8080 | port | no | no |
 | log_level        | debug | string | no | no |
 | output_log       | logs | path | no | no |
-| data_dir      | . | file path | no | no |
+| data_dir      | ~/.loki/storage | file path | no | no |
