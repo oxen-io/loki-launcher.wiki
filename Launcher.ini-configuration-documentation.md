@@ -16,7 +16,7 @@ Then we check for `/etc/loki-launcher/launcher.ini` (for global installations).
 | network | string | no | no | main | which network to configure for | 0.0.9 |
 | user | string | no | no | snode | which user to configure for | 0.0.10 |
 | group | string | no | no | snode | which group to configure for | 0.0.10 |
-| data_dir | path | no | no | ~/.loki[/testnet] | where to place blockchain, storage and network server data | 0.0.9 |
+~~| data_dir | path | no | no | ~/.loki[/testnet] | where to place blockchain, storage and network server data | 0.0.9 |~~
 
 `[blockchain]` section options
 
