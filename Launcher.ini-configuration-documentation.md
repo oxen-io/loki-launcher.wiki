@@ -66,7 +66,8 @@ Then we check for `/etc/loki-launcher/launcher.ini` (for global installations).
 | --- | ------------ | ---- | --------- | ---------------- |
 | enabled         | true | boolean | no | no |
 | binary_path      | /opt/loki-launcher/bin/loki-storage | file path | yes | no |
-| port             | 22023 | port | no | no |
+| port             | 22021 | port | no | no |
+| lmq_port         | 22020 | port | no | no |
 | log_level        | debug | string | no | no |
 | output_log       | logs | path | no | no |
 | data_dir      | ~/.loki/storage | file path | no | no |
