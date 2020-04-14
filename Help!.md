@@ -82,8 +82,12 @@ You either
 - had no "uptime credits"
 - were decomissioned ran out of "uptime credits"
 
+Also see https://docs.loki.network/ServiceNodes/DeregistrationRules/
+
 # How do I get "uptime credits"
 Just keep your snode happy and heath and credits will build over time
+
+Also see https://docs.loki.network/ServiceNodes/DeregistrationRules/
 
 # What ports do I need to have open?
 
@@ -91,6 +95,8 @@ Just keep your snode happy and heath and credits will build over time
 - 22021 storage https TCP (added 4.x)
 - 22023 blockchain rpc TCP 
 - 1090 lokinet service UDP (added 6.x)
+
+Please note that the old storage http port in the launcher was 22023 and was changed to 22021 in 1.0.5 to match the debs.
 
 # Is your node on this list?
 ```
