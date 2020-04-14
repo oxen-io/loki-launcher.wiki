@@ -1,0 +1,83 @@
+# How can I tell if everything is working?
+
+Use lokid's status command to check on the status
+
+### Launcher version
+in `loki-launcher client` run `status`
+
+### Debs version
+run `lokid status` in your shell
+
+### What to look for
+```
+Height: 511452/511452 (100.0%), net hash 18.75 MH/s, v7.1.3(net v15), up to date, 9(out)+10(in) connections, uptime 1d 1h 10m 25s
+SN: 1f7a9a4e7d0042dded66adc7a6f8cf0f84acf398d1a61fba46b2efb920712c47 active, proof: 7.7 minutes ago, last pings: 21sec (storage), 2.6min (lokinet)
+```
+You want to make sure last pings of storage and lokinet are under 10 minutes.
+
+### Debs version
+Try restarting your loki-node service:
+`systemctl restart loki-node`
+
+### Launcher version
+If something is amiss make sure `loki-launcher status` looks good
+
+```
+Running status
+replacing disk config with running config
+Last blockchain (re)start: 2020-04-06T01:19:52.473Z
+Last network    (re)start: 2020-04-06T01:19:56.233Z
+Last storage    (re)start: 2020-04-07T06:06:01.521Z
+┌────────────────┬──────────────────────────────┐
+│    (index)     │            Values            │
+├────────────────┼──────────────────────────────┤
+│    launcher    │      'running as 64070'      │
+│   blockchain   │      'running as 64086'      │
+│    lokiKey     │     'found at data/key'      │
+│    network     │      'running as 64128'      │
+│ storageServer  │      'running as 25707'      │
+│ blockchain_rpc │ 'running on 127.0.0.1:22023' │
+│  storage_rpc   │  'running on 0.0.0.0:22021'  │
+│  socketWorks   │        'running at .'        │
+└────────────────┴──────────────────────────────┘
+```
+You want to make sure, you have blockchain, storage and network all running. And that blockchain_rpc and storage_rpc are running. If something is not running, I recommended restarting the launcher.
+
+#### restart using systemd
+`sudo systemctl restart lokid`
+
+#### restart non-systemd
+`loki-launcher stop` wait for it to stop
+`loki-launcher start` wait for it to start
+
+# Why did I get decommissioned
+
+Usually one of the following:
+- Your loki-storage did not ping
+- Your lokinet did not ping
+- Your lokid did not submit an uptime proof within around 2 hours
+- Your lokid is not on the correct chain
+
+You can use lokiblocks.com, explorer.loki.aussie-pools.com and/or loki.imaginary.stream to current network height. We recommend checking at least two of these, as they can get off track too.
+
+After you remedy the above problem.
+You have to wait a varying amount of time for the network to
+1. Submit your uptime proof. In the lokid log or launcher's client mode, you want to look for:
+
+`2020-04-14 09:22:34.406 I Submitted uptime-proof for Service Node (yours): <1f7a9a4e7d0042dded66adc7a6f8cf0f84acf398d1a61fba46b2efb920712c47>`
+
+2. Receive your uptime proof back. In the lokid log or launcher's client mode, you want to look for:
+
+`2020-04-14 09:22:34.518 I Received uptime-proof confirmation back from network for Service Node (yours): <1f7a9a4e7d0042dded66adc7a6f8cf0f84acf398d1a61fba46b2efb920712c47>`
+
+3. Be re-tested by the "obligations quorum"
+
+The "obligations quorum" is 10 random nodes which tests another 50 nodes (including rejoining nodes) each block. To be tested by the "obligations quorum" should not be longer than 20 blocks. They're responsible for both deregistering/decommissioning plus recommissioning (which is why there can be a delay even after you start sending proofs again). The test is from all funded SNs, whether currently active or not.  Active ones can go to decomm or dereg; decommed ones can go to active or dereg.
+
+# Why did I get deregistered
+You either
+- had no "uptime credits"
+- were decomissioned ran out of "uptime credits"
+
+# How do I get "uptime credits"
+Just keep your snode happy and heath and credits will build over time
