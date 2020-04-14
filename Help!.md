@@ -9,6 +9,7 @@ in `loki-launcher client` run `status`
 run `lokid status` in your shell
 
 ### What to look for
+(notice this scrolls horizontally to the right, so be sure to see the end of the 2nd line here)
 ```
 Height: 511452/511452 (100.0%), net hash 18.75 MH/s, v7.1.3(net v15), up to date, 9(out)+10(in) connections, uptime 1d 1h 10m 25s
 SN: 1f7a9a4e7d0042dded66adc7a6f8cf0f84acf398d1a61fba46b2efb920712c47 active, proof: 7.7 minutes ago, last pings: 21sec (storage), 2.6min (lokinet)
