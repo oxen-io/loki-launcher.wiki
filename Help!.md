@@ -84,7 +84,8 @@ You either
 Just keep your snode happy and heath and credits will build over time
 
 # What ports do I need to have open?
-22020 storage lmq TCP (added 7.x)
-22021 storage https TCP (added 4.x)
-22023 blockchain rpc TCP 
-1090 lokinet service UDP (added 6.x)
+
+- 22020 storage lmq TCP (added 7.x)
+- 22021 storage https TCP (added 4.x)
+- 22023 blockchain rpc TCP 
+- 1090 lokinet service UDP (added 6.x)
