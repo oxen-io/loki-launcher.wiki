@@ -1,4 +1,4 @@
-Disclaimer this may not be 100% accurate but we're working on improving it. It's meant as a best effort to provide a quick guide snopers (service node operators) can use to get a better understanding of snode operation to reduce confusion and misconfiguration
+Disclaimer This is a living document, we're working on improving it, it may have a few errors still. It's meant as a best effort to provide a quick guide snopers (service node operators) can use to get a better understanding of snode operation to reduce confusion and misconfiguration
 
 # How can I tell if everything is working?
 
@@ -122,3 +122,12 @@ These nodes are misconfigured, please contact us how on to resolve.
 
 # How do I move a service node?
 coming soon
+~/.loki/key
+~/.loki/key_ed25519
+~/.loki/storage/storage.db
+~/.loki/storage/*.pem?
+~/.loki/network/encryption.private
+~/.loki/network/transport.private
+
+# I got decommissioned even though the network received my uptime-proof
+This likely means you failed external testing by the "obligations quorum". You need make sure all the latest storage server, lokinet lokid required ports are open and not firewalled on your public IP address (and port forwarded if NAT'd). 
