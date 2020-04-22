@@ -71,3 +71,11 @@ Then we check for `/etc/loki-launcher/launcher.ini` (for global installations).
 | log_level        | debug | string | no | no |
 | output_log       | logs | path | no | no |
 | data_dir      | ~/.loki/storage | file path | no | no |
+
+`[web_api]` section options
+
+| key | default value | type | required? | auto-detectable? |
+| --- | ------------ | ---- | --------- | ---------------- |
+| enabled  | true | boolean | no | yes |
+| ip       | 127.0.0.1 | ip | no | yes |
+| port     | 22020 | port | no | yes |
