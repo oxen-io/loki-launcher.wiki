@@ -121,13 +121,21 @@ These nodes are misconfigured, please contact us how on to resolve.
 
 
 # How do I move a service node?
-coming soon
+WIP
+## launcher version
+`loki-launcher export`
+`loki-launcher import FILENAME`
+
+## deb version
+required files
+```
 ~/.loki/key
 ~/.loki/key_ed25519
 ~/.loki/storage/storage.db
 ~/.loki/storage/*.pem?
 ~/.loki/network/encryption.private
 ~/.loki/network/transport.private
+```
 
 # I got decommissioned even though the network received my uptime-proof
 This likely means you failed external testing by the "obligations quorum". You need make sure all the latest storage server, lokinet lokid required ports are open and not firewalled on your public IP address (and port forwarded if NAT'd). 
