@@ -94,6 +94,7 @@ Also see https://docs.loki.network/ServiceNodes/DeregistrationRules/
 - 22020 storage lmq TCP (added 7.x)
 - 22021 storage https TCP (added 4.x)
 - 22023 blockchain rpc TCP 
+- 22025 blockchain quorum TCP
 - 1090 lokinet service UDP (added 6.x)
 
 Please note that the old storage http port in the launcher was 22023 and was changed to 22021 in 1.0.5 to match the debs.
