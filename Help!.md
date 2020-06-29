@@ -97,7 +97,7 @@ Also see https://docs.loki.network/ServiceNodes/DeregistrationRules/
 - 22025 blockchain quorum TCP
 - 1090 lokinet service UDP (added 6.x)
 
-Please note that the old storage http port in the launcher was 22023 and was changed to 22021 in 1.0.5 to match the debs.
+Please note that the old storage http port in the launcher was 23023 and was changed to 22021 in 1.0.5 to match the debs.
 
 # Is your node on this list?
 ```
