@@ -127,8 +127,7 @@ WIP
 `loki-launcher export`
 `loki-launcher import FILENAME`
 
-## deb version
-required files
+alt
 ```
 ~/.loki/key
 ~/.loki/key_ed25519
@@ -136,6 +135,20 @@ required files
 ~/.loki/storage/*.pem?
 ~/.loki/network/encryption.private
 ~/.loki/network/transport.private
+```
+
+## deb version
+required files from your data-directory in /var/lib/loki 
+```
+key
+key_ed25519
+storage/storage.db
+storage/*.pem?
+```
+and /var/lib/lokinet
+```
+encryption.private
+transport.private
 ```
 
 # I got decommissioned even though the network received my uptime-proof
